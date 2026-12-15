@@ -28,7 +28,7 @@ Agile Software Development - 192-304 Inter
 - [Database Design](docs/Database_Design.md)
 
 ## Google Stitch UX/UI Design
-Google Stitch Link: To be added
+https://stitch.google.com/projects/9620024108790958397
 
 ## Lab 3-2
 Combined Project Documentation and UX/UI Design.
